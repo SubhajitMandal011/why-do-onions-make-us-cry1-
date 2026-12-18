@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Onion Mystery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bulb" viewBox="0 0 120 130"><path d="M60 8C68 30 112 36 112 78C112 112 90 124 60 124S8 112 8 78C8 36 52 30 60 8Z" fill="currentColor"/><path d="M60 30C66 48 96 54 96 80C96 104 80 114 60 114S24 104 24 80C24 54 54 48 60 30Z" fill="#fff" opacity=".28"/><path d="M60 52C64 64 80 68 80 84C80 98 71 104 60 104S40 98 40 84C40 68 56 64 60 52Z" fill="#fff" opacity=".28"/></symbol></svg>
+<div id="progress"></div>
+<header class="masthead">
+    <span>SCIENCE IN THE KITCHEN</span>
+    <strong>The Onion Mystery</strong>
+    <nav><a href="#science">Story</a> <a href="#experiment">Lab</a> <a href="#quiz">Quiz</a> <a href="#sources">Sources</a></nav>
+</header>
+<main>
+    <section class="cover" id="top">
+        <span class="float f1">🧅</span><span class="float f2">💧</span><span class="float f3">✦</span><span class="float f4">🧅</span><span class="float f5">💧</span>
+        <h1>Why Do Onions Make Us Cry?</h1>
+        <p class="standfirst">A cut onion starts a chemical chain reaction, and your eyes are the target. Scroll to see the science behind the tears.</p>
+        <button id="exploreBtn">Start reading</button>
+    </section>
+
+    <section class="stats">
+        <div><b data-count="5000" data-suffix="+">0</b><span>years onions have been grown</span></div>
+        <div><b data-count="100" data-suffix="M+">0</b><span>tonnes grown worldwide each year</span></div>
+        <div><b data-count="89" data-suffix="%">0</b><span>of an onion is water</span></div>
+    </section>
+
+    <article class="story reveal" id="science">
+        <p class="kicker">01 · The discovery</p>
+        <h2>It’s not just an onion</h2>
+        <p class="lead">Hidden inside every onion is a fascinating chemical system. Cut it, and you trigger a reaction that releases a special gas into the air.</p>
+        <p>Onions absorb sulfur from the soil and store it in compounds that give them their smell and taste. While the onion is whole, these compounds sit safely in one part of each cell, and the enzymes that act on them sit in another.</p>
+        <blockquote>Cutting an onion breaks the wall between the two.</blockquote>
+        <p>People have grown onions for thousands of years, and they are a staple of cooking in almost every culture. Their tear-inducing power is a defence: it discourages animals from eating the plant.</p>
+    </article>
+
+    <section class="scrolly" id="peel">
+        <div class="sticky">
+            <svg viewBox="0 0 300 300" role="img" aria-label="An onion being peeled layer by layer">
+                <g class="ring" fill="#c58b4e"><ellipse cx="150" cy="160" rx="125" ry="120"/></g>
+                <g class="ring" fill="#9d4e8f"><ellipse cx="150" cy="160" rx="105" ry="100"/></g>
+                <g class="ring" fill="#d9a4cf"><ellipse cx="150" cy="160" rx="78" ry="74"/></g>
+                <g class="ring" fill="#f6e6f2"><ellipse cx="150" cy="160" rx="48" ry="45"/></g>
+                <path d="M150 140q-10-30 0-50q10 20 0 50Z" fill="#8bbf5a"/>
+            </svg>
+            <div class="captions">
+                <p class="cap on"><b>Layer 1 · Papery skin.</b> The dry outer skin protects the bulb and stops it drying out.</p>
+                <p class="cap"><b>Layer 2 · Fleshy leaf bases.</b> These thick layers store water, sugars and sulfur compounds.</p>
+                <p class="cap"><b>Layer 3 · Cells at work.</b> Inside each cell, enzymes wait in a separate compartment from the sulfur compounds.</p>
+                <p class="cap"><b>Layer 4 · The core.</b> A young shoot sits at the centre, the part the onion is protecting.</p>
+            </div>
+            <small>Keep scrolling to peel the onion</small>
+        </div>
+    </section>
+
+    <article class="story reveal" id="reaction">
+        <p class="kicker">02 · The chemistry</p>
+        <h2>What happens when you cut an onion?</h2>
+        <p class="lead">Cutting damages onion cells. Enzymes then help trigger chemical reactions that produce a volatile compound.</p>
+        <ol class="chain">
+            <li><details open><summary>1. Isoalliin</summary>A sulfur compound stored inside onion cells.</details></li>
+            <li><details><summary>2. Alliinase</summary>An enzyme kept apart from isoalliin until cutting breaks the cell. It converts isoalliin into 1-propenesulfenic acid.</details></li>
+            <li><details><summary>3. LF synthase</summary>A second enzyme, identified by Japanese researchers in 2002, that reshapes that acid.</details></li>
+            <li><details><summary>4. The tear gas</summary>Syn-propanethial-S-oxide evaporates and drifts up to your eyes.</details></li>
+        </ol>
+        <p>The first acid can also turn into other sulfur compounds. These give cooked onions their flavour, and they are why a chopped onion smells strong on a chopping board.</p>
+    </article>
+
+    <article class="story reveal" id="tears">
+        <p class="kicker">03 · The result</p>
+        <h2>Why do your eyes start watering?</h2>
+        <p class="lead">The gas reaches the surface of your eyes and irritates them. Your eyes respond by making tears to wash the irritant away.</p>
+        <ol class="chain steps">
+            <li>Nerves in the cornea, at the front of your eye, detect the irritant.</li>
+            <li>The trigeminal nerve carries the signal to your brainstem.</li>
+            <li>Your brain tells the tear glands to release tears.</li>
+            <li>Tears dilute and wash away the irritant.</li>
+        </ol>
+        <blockquote>The tears are not sadness. They are a reflex, like blinking.</blockquote>
+    </article>
+
+
+    <section class="lab dark" id="experiment">
+        <p class="kicker">04 · Try it yourself</p>
+        <h2>Let’s cut an onion!</h2>
+        <p>Click the onion or the button to chop. Watch the tear meter rise.</p>
+        <div class="onion-stage">
+            <div class="onion" id="onion" aria-hidden="true">
+                <svg viewBox="0 0 240 200" class="onion-svg">
+                    <defs>
+                        <linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#dfe5ec"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#9aa5b1"/></linearGradient>
+                        <g id="half">
+                            <path d="M120 18C130 60 215 70 215 115C215 160 175 182 120 182Z" fill="#9d4e8f"/>
+                            <path d="M120 45C128 75 190 82 190 118C190 150 160 166 120 166Z" fill="#d9a4cf"/>
+                            <path d="M120 75C126 95 165 100 165 123C165 142 146 150 120 150Z" fill="#f6e6f2"/>
+                            <path d="M120 105C124 114 140 118 140 128C140 138 132 142 120 142Z" fill="#fff"/>
+                        </g>
+                    </defs>
+                    <g class="half left"><use href="#half" transform="translate(240 0) scale(-1 1)"/></g>
+                    <g class="half right"><use href="#half"/></g>
+                    <circle class="splash" cx="120" cy="110" r="10"/>
+                    <line class="cutline" x1="120" y1="14" x2="120" y2="186"/>
+                </svg>
+                <svg viewBox="0 0 56 200" class="knife" aria-hidden="true">
+                    <rect x="20" y="0" width="16" height="58" rx="7" fill="#3b2a20"/>
+                    <circle cx="28" cy="14" r="2.5" fill="#c9b99a"/><circle cx="28" cy="40" r="2.5" fill="#c9b99a"/>
+                    <rect x="16" y="56" width="24" height="9" rx="2" fill="#7b838c"/>
+                    <path d="M12 65H44V184Q32 200 12 198Z" fill="url(#steel)" stroke="#6b7480" stroke-width="1.2"/>
+                    <path d="M18 70V190" stroke="#fff" stroke-width="2" opacity=".7"/>
+                </svg>
+            </div>
+            <div class="particles" id="particles" aria-hidden="true"></div>
+        </div>
+        <button id="cutBtn">Cut the Onion ✂️</button>
+        <div><label for="meter">Tear meter</label>
+        <meter id="meter" min="0" max="5" low="2" high="4" optimum="0" value="0"></meter></div>
+        <div class="box" aria-live="polite">
+            <h3 id="resultTitle">Ready for the experiment?</h3>
+            <p id="resultText">Click the button to see what happens inside an onion.</p>
+        </div>
+    </section>
+
+    <article class="story reveal" id="eyes">
+        <p class="kicker">05 · Inside your eyes</p>
+        <h2>Your eyes fight back</h2>
+        <figure>
+            <svg class="eye-icon" viewBox="0 0 320 200" role="img" aria-label="Eye with the tear gland above its outer corner">
+                <path d="M30 110Q160 10 290 110Q160 200 30 110Z" fill="#f5f5fa"/>
+                <circle cx="160" cy="105" r="45" fill="#6d5bb5"/>
+                <circle cx="160" cy="105" r="20" fill="#101014"/>
+                <circle cx="175" cy="90" r="8" fill="white"/>
+                <ellipse cx="265" cy="45" rx="35" ry="20" fill="#f0a6b8"/>
+                <text x="265" y="15" fill="#c5c5d0" font-size="14" text-anchor="middle">Tear gland</text>
+                <path class="tear" d="M70 140q-18 30 0 38q18-8 0-38Z" fill="#60c5f7"/>
+            </svg>
+            <figcaption>The tear gland sits above the outer corner of each eye.</figcaption>
+        </figure>
+        <button id="eyeBtn">Discover What Happens</button>
+        <div class="box" aria-live="polite">
+            <h3 id="eyeTitle">Your eyes have a defence system!</h3>
+            <p id="eyeText">Click the button to discover how your eyes respond to onion irritation.</p>
+        </div>
+    </article>
+
+    <section class="gallery">
+        <p class="kicker">06 · Meet the family</p>
+        <h2>Not all onions are equal</h2>
+        <div class="grid">
+            <figure class="reveal"><svg viewBox="0 0 120 130" role="img" aria-label="Yellow onion" style="color:#d9a441"><use href="#bulb"/></svg><figcaption><b>Yellow</b></figcaption></figure><figure class="reveal"><svg viewBox="0 0 120 130" role="img" aria-label="Red onion" style="color:#a8324f"><use href="#bulb"/></svg><figcaption><b>Red</b></figcaption></figure><figure class="reveal"><svg viewBox="0 0 120 130" role="img" aria-label="White onion" style="color:#ece6d3"><use href="#bulb"/></svg><figcaption><b>White</b></figcaption></figure><figure class="reveal"><svg viewBox="0 0 120 130" role="img" aria-label="Sweet onion" style="color:#e8c46a"><use href="#bulb"/></svg><figcaption><b>Sweet</b></figcaption></figure><figure class="reveal"><svg viewBox="0 0 120 130" role="img" aria-label="Shallot onion" style="color:#9a6a4a"><use href="#bulb"/></svg><figcaption><b>Shallot</b></figcaption></figure>
+        </div>
+        <p class="note">Sweet onions such as Vidalia usually sting less because they take up less sulfur from the soil. Shallots are milder and more delicate than most onions.</p>
+    </section>
+
+    <section class="story reveal">
+        <p class="kicker">07 · The future</p>
+        <h2>The tearless onion</h2>
+        <p class="lead">Because scientists found the enzyme behind the tears, they could ask a bold question: what if an onion lacked it?</p>
+        <p>In 2008, researchers in New Zealand and Japan silenced the gene for that enzyme and grew onions whose tear-causing enzyme activity dropped dramatically. Plant breeders have since worked on milder varieties too, and kitchen gadgets and tips try to solve the same problem from the other side.</p>
+    </section>
+
+    <section class="lab" id="tricks-section">
+        <p class="kicker">08 · Kitchen tips</p>
+        <h2>Can you stop the tears?</h2>
+        <p>Pick a trick to see whether it helps.</p>
+        <div class="choices" id="tricks">
+            <button data-msg="Helps. Cold slows the release of the irritating gas.">Chill the onion</button>
+            <button data-msg="Helps. A sharp knife damages fewer cells.">Use a sharp knife</button>
+            <button data-msg="Helps a lot. Snug goggles keep the gas away from your eyes.">Wear goggles</button>
+            <button data-msg="Not reliable. There’s little good evidence for this one.">Chew gum</button>
+        </div>
+        <p id="trickText" aria-live="polite"></p>
+    </section>
+
+    <section class="lab dark" id="quiz">
+        <p class="kicker">09 · Test yourself</p>
+        <h2>Quick quiz</h2>
+        <p id="question" aria-live="polite"></p>
+        <div class="choices" id="answers"></div>
+        <p id="feedback" aria-live="polite"></p>
+    </section>
+
+    <section class="sources reveal" id="sources">
+        <p class="kicker">Sources &amp; credits</p>
+        <h2>Where this information comes from</h2>
+        <ol>
+            <li>Imai, S. et al. (2002). “Plant biochemistry: an onion enzyme that makes the eyes water.” <i>Nature</i>, 419, 685. <a href="https://pubmed.ncbi.nlm.nih.gov/12384686/" target="_blank" rel="noopener">PubMed</a></li>
+            <li>Eady, C. C. et al. (2008). “Silencing Onion Lachrymatory Factor Synthase Causes a Significant Change in the Sulfur Secondary Metabolite Profile.” <i>Plant Physiology</i>, 147(4), 2096–2106. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2492635" target="_blank" rel="noopener">Open access</a></li>
+            <li>Science News (2002). “Less Crying in the Kitchen: Tasty, tearfree onions on the horizon.” <a href="https://www.sciencenews.org/article/less-crying-kitchen-tasty-tearfree-onions-horizon" target="_blank" rel="noopener">Read article</a></li>
+            <li>NPR, The Salt (2016). “The Science Of Why Onions Make Us Cry”, with chemist Eric Block. <a href="https://www.npr.org/sections/thesalt/2016/06/22/482032913/the-science-of-why-onions-make-us-cry" target="_blank" rel="noopener">Read article</a></li>
+            <li>Texas A&amp;M Vital Record (2017). “You asked: Why do onions make you cry?” <a href="https://vitalrecord.tamu.edu/asked-onions-make-cry" target="_blank" rel="noopener">Read article</a></li>
+        </ol>
+        <h3>Credits</h3>
+        <p>Illustrations and animations: drawn in code for this project. Emoji: your device’s own emoji font. Facts are simplified for a general audience, so check the sources above for full detail.</p>
+    </section>
+</main>
+<footer>THANK YOU!</footer>
+<script src="script.js"></script>
+</body>
+</html>
